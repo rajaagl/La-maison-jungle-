@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/La-maison-jungle-/static/css/main.77d6e50a.chunk.css",
+    "main.js": "/La-maison-jungle-/static/js/main.b3e90799.chunk.js",
+    "main.js.map": "/La-maison-jungle-/static/js/main.b3e90799.chunk.js.map",
+    "runtime-main.js": "/La-maison-jungle-/static/js/runtime-main.bdd4e41e.js",
+    "runtime-main.js.map": "/La-maison-jungle-/static/js/runtime-main.bdd4e41e.js.map",
+    "static/js/2.876c3983.chunk.js": "/La-maison-jungle-/static/js/2.876c3983.chunk.js",
+    "static/js/2.876c3983.chunk.js.map": "/La-maison-jungle-/static/js/2.876c3983.chunk.js.map",
+    "index.html": "/La-maison-jungle-/index.html",
+    "static/css/main.77d6e50a.chunk.css.map": "/La-maison-jungle-/static/css/main.77d6e50a.chunk.css.map",
+    "static/js/2.876c3983.chunk.js.LICENSE.txt": "/La-maison-jungle-/static/js/2.876c3983.chunk.js.LICENSE.txt",
+    "static/media/basil.be00474e.jpg": "/La-maison-jungle-/static/media/basil.be00474e.jpg",
+    "static/media/cactus.a71c2062.jpg": "/La-maison-jungle-/static/media/cactus.a71c2062.jpg",
+    "static/media/calathea.455c33e2.jpg": "/La-maison-jungle-/static/media/calathea.455c33e2.jpg",
+    "static/media/lyrata.2e915120.jpg": "/La-maison-jungle-/static/media/lyrata.2e915120.jpg",
+    "static/media/mint.b83a3d2e.jpg": "/La-maison-jungle-/static/media/mint.b83a3d2e.jpg",
+    "static/media/monstera.ec0819da.jpg": "/La-maison-jungle-/static/media/monstera.ec0819da.jpg",
+    "static/media/olivier.b2908b40.jpg": "/La-maison-jungle-/static/media/olivier.b2908b40.jpg",
+    "static/media/pothos.d72dc0ac.jpg": "/La-maison-jungle-/static/media/pothos.d72dc0ac.jpg",
+    "static/media/succulent.f4329849.jpg": "/La-maison-jungle-/static/media/succulent.f4329849.jpg",
+    "static/media/sun.26fb5ace.svg": "/La-maison-jungle-/static/media/sun.26fb5ace.svg",
+    "static/media/wallet.f90adaf5.png": "/La-maison-jungle-/static/media/wallet.f90adaf5.png",
+    "static/media/water.cceb486f.svg": "/La-maison-jungle-/static/media/water.cceb486f.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.bdd4e41e.js",
+    "static/js/2.876c3983.chunk.js",
+    "static/css/main.77d6e50a.chunk.css",
+    "static/js/main.b3e90799.chunk.js"
+  ]
+}
